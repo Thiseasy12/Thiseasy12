@@ -12,7 +12,7 @@
 
 ---
 
-### 🚀 Sobre mí
+### By me
 
 - 🚀 Passionate web developer building clean, functional, and accessible digital experiences.
 - 🔧 Proficient with modern technologies like **HTML, CSS, JavaScript, React, Node.js**, and more.
